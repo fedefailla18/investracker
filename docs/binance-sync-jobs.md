@@ -135,7 +135,7 @@ date — advancing it early would cause the incremental sync to silently skip a 
 WebSocket (`/user/queue/sync-status`) messages for this path are `JOB_FINISHED`/`JOB_CRASHED` with
 a `jobId` — deliberately a "go refetch" ping, not the full job state, so the frontend has one
 source of truth (the jobs endpoints) instead of trusting a socket payload that might arrive out
-of order or be missed entirely. The frontend (`SyncJobsPanel` in `importer-porfolio`) also polls
+of order or be missed entirely. The frontend (`SyncJobsPanel` in `investracker-ui`) also polls
 every 4s while any job is PENDING/RUNNING, so the socket ping is a latency optimization, not a
 requirement.
 
